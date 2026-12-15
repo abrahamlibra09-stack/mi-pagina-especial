@@ -16,13 +16,13 @@
   ];
 
   // Coloca aquí las rutas de tus fotos (por ejemplo: "fotos/foto1.jpg", "fotos/foto2.png")
-  const FOTOS_ORBITA = [
-    "fotos/foto5.jpg",
-    "fotos/foto6.jpg",
-    "fotos/foto8.png",
-    "fotos/foto9.jpeg",
-    "fotos/foto10.jpeg"
-  ];
+const FOTOS_ORBITA = [
+    "foto5.jpg",
+    "foto6.jpg",
+    "foto8.png",
+    "foto9.jpeg",
+    "foto10.jpeg"
+];
 
   const COLOR_NIEBLA_FONDO = 0x051326;
 
