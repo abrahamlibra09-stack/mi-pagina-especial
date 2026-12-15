@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Feliz Día de los Carritos Hot Wheels — A + K</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+
+
+  <!-- Pantalla de inicio -->
+ <div id="start-screen" class="overlay">
+    <div class="start-content">
+      <p class="tap-text">Un pequeño detalle para ti</p>
+      <button id="start-btn" class="soft-start-btn">
+        <span>TOCA PARA INICIAR</span>
+      </button>
+    </div>
+  </div>
+<div id="scene-hud" style="position:fixed;bottom:24px;left:50%;transform:translateX(-50%);text-align:center;pointer-events:none;color:#e0f2fe;">
+  <div id="scene-title" style="font-size:12px;letter-spacing:0.08em;opacity:0.75;"></div>
+  <div id="scene-lyric" style="font-size:16px;font-weight:600;margin-top:4px;"></div>
+</div>
+  <!-- Título superior fijo -->
+  <header class="top-header">
+    <h1>Feliz mesiversario amor te quiero 💙 </h1>
+  </header>
+
+  <!-- Controles flotantes (música y dedicatoria) -->
+  <div class="floating-actions">
+    <button id="toggle-music-btn" class="floating-btn" title="Pausar o reproducir música">🎵</button>
+    <button id="open-modal-btn" class="floating-btn" title="Leer dedicatoria">🩵</button>
+  </div>
+
+  <!-- Contenedor del Canvas 3D -->
+  <div id="canvas-container"></div>
+
+  <!-- Modal de dedicatoria -->
+  <div id="letter-modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="close-modal-btn" class="close-btn">&times;</button>
+      <h2>Para ti 🩵</h2>
+      <div class="modal-body">
+        <p>Hay personas que llegan y sin darse cuenta, hacen que muchos de tus días sean mejores. Así eres tú para mí.</p>
+        <p>Gracias por cada momento compartido, por las risas y por estar ahí incluso en lo simple. Quiero que sepas cuánto vales y cuánto significas para mí.</p>
+        <p>Que este detalle te recuerde, hoy y siempre, lo especial que eres. A + K.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Música de fondo: coloca tu archivo en la misma carpeta o ajusta la ruta -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
